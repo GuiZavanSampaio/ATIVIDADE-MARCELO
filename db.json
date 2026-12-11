@@ -1,0 +1,55 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Teclado Mecânico",
+      "descricao": "Teclado USB com iluminação e switches mecânicos.",
+      "categoria": "Periféricos",
+      "preco": 189.9,
+      "quantidade": 12,
+      "sku": "TEC-001",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "2",
+      "nome": "Mouse Sem Fio",
+      "descricao": "Mouse óptico sem fio com conexão USB.",
+      "categoria": "Periféricos",
+      "preco": 79.9,
+      "quantidade": 3,
+      "sku": "MOU-002",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "3",
+      "nome": "Monitor 24 polegadas",
+      "descricao": "Monitor Full HD de 24 polegadas com entrada HDMI.",
+      "categoria": "Monitores",
+      "preco": 899,
+      "quantidade": 7,
+      "sku": "MON-003",
+      "dataCadastro": "2026-12-02"
+    },
+    {
+      "id": "4",
+      "nome": "Cabo HDMI 2 metros",
+      "descricao": "Cabo HDMI 2.0 com suporte a 4K e 2 metros de comprimento.",
+      "categoria": "Cabos e Adaptadores",
+      "preco": 29.9,
+      "quantidade": 2,
+      "sku": "CAB-004",
+      "dataCadastro": "2026-12-03"
+    },
+    {
+      "nome": "Produto teste",
+      "descricao": "teste teste",
+      "categoria": "Outros",
+      "preco": 1000000,
+      "quantidade": 1,
+      "sku": "TESTE",
+      "dataCadastro": "2026-12-11",
+      "id": "hF1qxpjOeE8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
