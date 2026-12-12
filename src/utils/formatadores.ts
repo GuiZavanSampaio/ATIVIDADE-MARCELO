@@ -17,11 +17,12 @@ export function hojeISO(): string {
 export const LIMITE_ESTOQUE_BAIXO = 5;
 
 export const CATEGORIAS = [
-  'Periféricos',
-  'Monitores',
-  'Hardware',
-  'Cabos e Adaptadores',
-  'Armazenamento',
-  'Áudio',
+  'Rações',
+  'Petiscos',
+  'Brinquedos',
+  'Acessórios',
+  'Higiene e Beleza',
+  'Farmácia Veterinária',
+  'Camas e Casinhas',
   'Outros',
 ];

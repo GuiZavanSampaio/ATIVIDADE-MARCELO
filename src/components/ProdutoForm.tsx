@@ -101,7 +101,7 @@ export function ProdutoForm({ produto, textoBotao, onSubmit, onCancelar }: Produ
         </Campo>
 
         <Campo rotulo="Código SKU" id="sku" erro={erros.sku}>
-          <input id="sku" name="sku" className={classeCampo('sku')} value={valores.sku} onChange={alterar} placeholder="Ex.: TEC-001" />
+          <input id="sku" name="sku" className={classeCampo('sku')} value={valores.sku} onChange={alterar} placeholder="Ex.: RAC-001" />
         </Campo>
 
         <Campo rotulo="Descrição" id="descricao" erro={erros.descricao} larguraTotal>
